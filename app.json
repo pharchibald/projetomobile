@@ -18,6 +18,13 @@
         "projectId": "9043e663-dd23-4efc-9a79-7f1781c86418"
       }
     },
-    "owner": "pharchibald13"
+    "owner": "pharchibald13",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/9043e663-dd23-4efc-9a79-7f1781c86418"
+    },
+    "ios": {}
   }
 }

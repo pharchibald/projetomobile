@@ -5,7 +5,7 @@ const indicators=[{name:'Projetos',value:12,color:'#4F46E5',bg:'#EEF2FF',symbol:
 export default function Dashboard({onLogout}) {
  return <Page>
   <Text style={s.eyebrow}>VISÃO GERAL / 02</Text><Text style={s.heading}>Meu Dashboard</Text>
-  <Text style={s.body}>Olá, seja bem-vindo!</Text>
+  <Text style={s.body}>Olá! Este aplicativo recebeu uma atualização.</Text>
   <Text style={{fontWeight:'700',fontSize:18,color:'#0F172A',marginTop:12}}>Seus indicadores</Text>
   {indicators.map(item=><View key={item.name} style={styles.card}><View style={[styles.symbol,{backgroundColor:item.bg}]}><Text style={{fontSize:23,fontWeight:'800',color:item.color}}>{item.symbol}</Text></View><View style={{flex:1}}><Text style={s.body}>{item.name}</Text><Text style={{fontSize:34,fontWeight:'800',color:item.color}}>{item.value}</Text></View></View>)}
   <View style={{flex:1,minHeight:12}}/><Button title="Sair" onPress={onLogout} secondary/>
